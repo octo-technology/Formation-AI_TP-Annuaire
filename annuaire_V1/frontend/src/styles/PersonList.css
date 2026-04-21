@@ -1,0 +1,139 @@
+/**
+ * PersonList Component Styles
+ * 
+ * Scrollable list of person items
+ */
+
+.person-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+/* Custom scrollbar */
+.person-list::-webkit-scrollbar {
+  width: 8px;
+}
+
+.person-list::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.person-list::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+.person-list::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+.person-list__item {
+  display: block;
+}
+
+.person-list__button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+}
+
+.person-list__button:hover {
+  background: #f8f9fa;
+  border-color: #4A90E2;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.person-list__button:active {
+  transform: translateY(0);
+}
+
+.person-list__info {
+  flex: 1;
+  min-width: 0; /* Allow text truncation */
+}
+
+.person-list__name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2C3E50;
+  margin-bottom: 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.person-list__org {
+  font-size: 14px;
+  color: #7f8c8d;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.person-list__arrow {
+  font-size: 20px;
+  color: #4A90E2;
+  flex-shrink: 0;
+}
+
+/* Loading state */
+.person-list--loading,
+.person-list--empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  gap: 16px;
+}
+
+.person-list__spinner {
+  font-size: 48px;
+  animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.person-list__message {
+  font-size: 18px;
+  color: #7f8c8d;
+  margin: 0;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .person-list__button {
+    padding: 12px;
+  }
+  
+  .person-list__name {
+    font-size: 15px;
+  }
+  
+  .person-list__org {
+    font-size: 13px;
+  }
+}

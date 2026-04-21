@@ -1,0 +1,167 @@
+[
+  {
+    "uid": 1001,
+    "poly": "ABCD",
+    "nom": "Dupont",
+    "prenom": "Jean",
+    "dateEntree": "2020-01-15",
+    "organisation": "IT Department",
+    "manager": {
+      "uid": 1002,
+      "nom": "Martin",
+      "prenom": "Sophie",
+      "poly": "EFGH"
+    },
+    "photo": "dupont_jean.jpg"
+  },
+  {
+    "uid": 1002,
+    "poly": "EFGH",
+    "nom": "Martin",
+    "prenom": "Sophie",
+    "dateEntree": "2018-03-20",
+    "organisation": "IT Department",
+    "manager": null,
+    "photo": "martin_sophie.jpg"
+  },
+  {
+    "uid": 1003,
+    "poly": "IJKL",
+    "nom": "Durand",
+    "prenom": "Pierre",
+    "dateEntree": "2019-06-10",
+    "organisation": "Human Resources",
+    "manager": {
+      "uid": 1004,
+      "nom": "Bernard",
+      "prenom": "Marie",
+      "poly": "MNOP"
+    },
+    "photo": "durand_pierre.jpg"
+  },
+  {
+    "uid": 1004,
+    "poly": "MNOP",
+    "nom": "Bernard",
+    "prenom": "Marie",
+    "dateEntree": "2016-09-05",
+    "organisation": "Human Resources",
+    "manager": null,
+    "photo": "bernard_marie.jpg"
+  },
+  {
+    "uid": 1005,
+    "poly": "QRST",
+    "nom": "Lefebvre",
+    "prenom": "Luc",
+    "dateEntree": "2021-02-14",
+    "organisation": "Finance",
+    "manager": {
+      "uid": 1006,
+      "nom": "Dubois",
+      "prenom": "Claire",
+      "poly": "UVWX"
+    },
+    "photo": "lefebvre_luc.jpg"
+  },
+  {
+    "uid": 1006,
+    "poly": "UVWX",
+    "nom": "Dubois",
+    "prenom": "Claire",
+    "dateEntree": "2017-11-22",
+    "organisation": "Finance",
+    "manager": null,
+    "photo": "dubois_claire.jpg"
+  },
+  {
+    "uid": 1007,
+    "poly": "YZAB",
+    "nom": "Moreau",
+    "prenom": "Antoine",
+    "dateEntree": "2022-04-03",
+    "organisation": "IT Department",
+    "manager": {
+      "uid": 1002,
+      "nom": "Martin",
+      "prenom": "Sophie",
+      "poly": "EFGH"
+    },
+    "photo": "moreau_antoine.jpg"
+  },
+  {
+    "uid": 1008,
+    "poly": "CDEF",
+    "nom": "Laurent",
+    "prenom": "Isabelle",
+    "dateEntree": "2019-08-16",
+    "organisation": "Marketing",
+    "manager": {
+      "uid": 1009,
+      "nom": "Simon",
+      "prenom": "Thomas",
+      "poly": "GHIJ"
+    },
+    "photo": "laurent_isabelle.jpg"
+  },
+  {
+    "uid": 1009,
+    "poly": "GHIJ",
+    "nom": "Simon",
+    "prenom": "Thomas",
+    "dateEntree": "2015-05-12",
+    "organisation": "Marketing",
+    "manager": null,
+    "photo": "simon_thomas.jpg"
+  },
+  {
+    "uid": 1010,
+    "poly": "KLMN",
+    "nom": "Michel",
+    "prenom": "Caroline",
+    "dateEntree": "2020-10-07",
+    "organisation": "Research & Development",
+    "manager": {
+      "uid": 1011,
+      "nom": "Garcia",
+      "prenom": "Philippe",
+      "poly": "OPQR"
+    },
+    "photo": "michel_caroline.jpg"
+  },
+  {
+    "uid": 1011,
+    "poly": "OPQR",
+    "nom": "Garcia",
+    "prenom": "Philippe",
+    "dateEntree": "2014-07-30",
+    "organisation": "Research & Development",
+    "manager": null,
+    "photo": "garcia_philippe.jpg"
+  },
+  {
+    "uid": 1012,
+    "poly": "STUV",
+    "nom": "Rousseau",
+    "prenom": "Émilie",
+    "dateEntree": "2021-12-01",
+    "organisation": "Legal Department",
+    "manager": null,
+    "photo": "rousseau_emilie.jpg"
+  },
+  {
+    "uid": 1013,
+    "poly": "WXYZ",
+    "nom": "Petit",
+    "prenom": "Alexandre",
+    "dateEntree": "2023-01-18",
+    "organisation": "IT Department",
+    "manager": {
+      "uid": 1002,
+      "nom": "Martin",
+      "prenom": "Sophie",
+      "poly": "EFGH"
+    },
+    "photo": "petit_alexandre.jpg"
+  }
+]

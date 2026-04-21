@@ -1,0 +1,22 @@
+Elements technico-fonctionnel sur la recherche de personnes
+
+Back end
+- coté API, le GET retourne toutes les personnes
+- dans un premier temps la liste des personnes est dans un json
+- le code doit utiliser ce json pour faire un modèle "typescript" qui est ensuite exploité pour faire le retour (différence entre modèle de stockage et api)
+- Les attributs : uid (long), quadri (string), nom, prénom, date d'entrée dans la société (pas d'heure), organisation de rattachement (string), manager (un autre "people"), nom du fichier "photo"
+- les photos sont stockées dans un répertoire "photo" du back end.
+- la récupération de la photo n'est pas implémentée dans cette itération
+- Tous les attributs du modèle sont retournés via l'api
+
+
+Front end
+- la nouvelle page (recherche) doit être développée
+- elle est accessible par un click sur la landing page (quand le bouton est activé)
+- au fur et à mesure de la saisie, les personnes trouvées sont affichées
+- un screen shot est fourni pour inspiration (SCpageRecherche.png)
+- L'appel à l'api/people est fait dès que le health check est ok et le contenu est stocké pour une durée de 12 heures dans la session du navigateur
+- quand l'utilisateur a saisi une personne, sa fiche signalétique est affichées
+- fait au plus simple pour l'affichage de cette fiche signalétique, on la fera évoluer suite aux retours utilisateurs
+
+

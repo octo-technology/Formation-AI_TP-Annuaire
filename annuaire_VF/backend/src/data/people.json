@@ -1,0 +1,84 @@
+{
+  "people": [
+    {
+      "uid": 1001,
+      "quadri": "JSMI",
+      "nom": "Smith",
+      "prenom": "Jane",
+      "dateEntree": "2018-05-20",
+      "organisation": "Engineering",
+      "managerId": null,
+      "photoFilename": "jsmi.jpg"
+    },
+    {
+      "uid": 1002,
+      "quadri": "JDOE",
+      "nom": "Doe",
+      "prenom": "John",
+      "dateEntree": "2020-01-15",
+      "organisation": "Engineering",
+      "managerId": 1001,
+      "photoFilename": "jdoe.jpg"
+    },
+    {
+      "uid": 1003,
+      "quadri": "MDUR",
+      "nom": "Durand",
+      "prenom": "Marie",
+      "dateEntree": "2021-03-10",
+      "organisation": "Marketing",
+      "managerId": 1001,
+      "photoFilename": "mdur.jpg"
+    },
+    {
+      "uid": 1004,
+      "quadri": "PMAR",
+      "nom": "Martin",
+      "prenom": "Pierre",
+      "dateEntree": "2019-11-05",
+      "organisation": "Engineering",
+      "managerId": 1002,
+      "photoFilename": "pmar.jpg"
+    },
+    {
+      "uid": 1005,
+      "quadri": "SBLA",
+      "nom": "Blanc",
+      "prenom": "Sophie",
+      "dateEntree": "2022-06-12",
+      "organisation": "Marketing",
+      "managerId": 1003,
+      "photoFilename": "sbla.jpg"
+    },
+    {
+      "uid": 1006,
+      "quadri": "LDUP",
+      "nom": "Dupont",
+      "prenom": "Luc",
+      "dateEntree": "2020-09-18",
+      "organisation": "Sales",
+      "managerId": null,
+      "photoFilename": "ldup.jpg"
+    },
+    {
+      "uid": 1007,
+      "quadri": "ABEN",
+      "nom": "Bernard",
+      "prenom": "Alice",
+      "dateEntree": "2021-12-01",
+      "organisation": "Sales",
+      "managerId": 1006,
+      "photoFilename": "aben.jpg"
+    },
+    {
+      "uid": 1008,
+      "quadri": "TROU",
+      "nom": "Rousseau",
+      "prenom": "Thomas",
+      "dateEntree": "2023-02-14",
+      "organisation": "Engineering",
+      "managerId": 1002,
+      "photoFilename": "trou.jpg"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+/**
+ * SearchBar Component Styles
+ * 
+ * Search input with icon and clear button
+ */
+
+.search-bar {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.search-bar__icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  pointer-events: none;
+  color: #666;
+}
+
+.search-bar__input {
+  width: 100%;
+  padding: 14px 48px 14px 48px;
+  font-size: 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 24px;
+  background: white;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.search-bar__input:focus {
+  border-color: #4A90E2;
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+}
+
+.search-bar__input::placeholder {
+  color: #999;
+}
+
+.search-bar__clear {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  border: none;
+  background: #e0e0e0;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 20px;
+  line-height: 1;
+  color: #666;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.search-bar__clear:hover {
+  background: #ccc;
+  color: #333;
+}
+
+.search-bar__clear:active {
+  transform: translateY(-50%) scale(0.95);
+}

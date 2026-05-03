@@ -70,6 +70,8 @@ L'agent exécute le plan tâche par tâche. Vous restez aux commandes : observez
 
 Lancez l'application, testez les scénarios issus de votre spec, et faites le débrief : qu'est-ce que l'approche maîtrisée a changé concrètement par rapport au vibe coding ?
 
+**Ce que vous obtenez en sortie :** la confirmation que l'implémentation correspond à la spec, et une compréhension concrète de ce que le développement maîtrisé change par rapport au vibe coding.
+
 **Consignes détaillées :** [workshop/04-verify.md](./annuaire_V1/workshop/04-verify.md)
 
 ---

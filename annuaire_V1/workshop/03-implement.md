@@ -16,6 +16,14 @@ Lancez l'exécution du plan. Les skills `superpowers:executing-plans` et `superp
 
 ---
 
+## Ce que vous obtenez en sortie
+
+- Une implémentation complète avec **tests passants** pour chaque composant
+- Le cycle RED → GREEN observable sur chaque tâche
+- Un code qui correspond au plan validé — pas de fichiers non prévus, pas de fonctionnalités ajoutées
+
+---
+
 ## Comment observer et piloter
 
 À chaque checkpoint (fin de tâche), vérifiez :

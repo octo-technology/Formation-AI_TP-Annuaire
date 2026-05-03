@@ -16,6 +16,14 @@ Demandez à l'agent de procéder à la vérification finale. Le skill `superpowe
 
 ---
 
+## Ce que vous obtenez en sortie
+
+- La **confirmation explicite** que chaque critère de succès de votre spec est rempli
+- Un rapport de vérification produit par l'agent
+- La certitude que l'implémentation correspond à la spec — pas juste aux tests
+
+---
+
 ## Scénarios manuels à tester
 
 Reprenez les critères de succès de votre spec et testez-les dans le navigateur :
@@ -32,6 +40,14 @@ Reprenez les critères de succès de votre spec et testez-les dans le navigateur
 ## Si quelque chose ne fonctionne pas
 
 Comparez votre implémentation avec `annuaire_VF/` pour identifier l'écart. Ne copiez pas — comprenez la différence et demandez à l'agent de corriger.
+
+---
+
+## Questions de validation
+
+- Tous les scénarios manuels de la liste ci-dessus passent-ils ?
+- L'agent a-t-il confirmé que chaque critère de succès de la spec est rempli ?
+- Y a-t-il un écart entre ce que les tests vérifient et ce que vous avez testé manuellement ?
 
 ---
 

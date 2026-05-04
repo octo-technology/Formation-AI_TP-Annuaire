@@ -42,4 +42,4 @@ Un fichier de spec (que l'agent proposera de sauvegarder) contenant :
 
 ---
 
-> *Bloqué ou incertain sur ce que doit contenir la spec ? → [hints.md](./hints.md)*
+> *Bloqué ou incertain sur ce que doit contenir la spec ? → [hints.md](hints.md)*

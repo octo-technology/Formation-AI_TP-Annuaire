@@ -62,4 +62,4 @@ Prenez quelques minutes pour réfléchir à ces questions :
 
 ---
 
-> *Bloqué sur un scénario qui ne fonctionne pas ? → [hints.md](./hints.md)*
+> *Bloqué sur un scénario qui ne fonctionne pas ? → [hints.md](hints.md)*

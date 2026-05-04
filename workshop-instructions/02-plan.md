@@ -39,4 +39,4 @@ Un plan technique (que l'agent proposera de sauvegarder) contenant :
 
 ---
 
-> *Bloqué ou incertain sur ce qu'un bon plan doit contenir ? → [hints.md](./hints.md)*
+> *Bloqué ou incertain sur ce qu'un bon plan doit contenir ? → [hints.md](hints.md)*

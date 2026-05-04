@@ -2,17 +2,22 @@
 
 ## Pourquoi ce TP ?
 
-Le **vibe coding** consiste à donner une idée vague à un agent et à espérer que le résultat soit bon. Ça fonctionne parfois. Ça échoue souvent dès que le problème est légèrement complexe.
+Le **vibe coding** consiste à donner une idée vague à un agent et à espérer que le résultat soit bon. Ça fonctionne
+parfois. Ça échoue souvent dès que le problème est légèrement complexe.
 
-Ce TP explore une alternative : le **développement maîtrisé par agent**. L'agent exécute, vous pilotez. Vous définissez la spec, validez le plan, observez l'implémentation, et vérifiez le résultat. L'agent fait le travail répétitif — vous gardez le contrôle sur ce qui compte.
+Ce TP explore une alternative : le **développement maîtrisé par agent**. L'agent exécute, vous pilotez. Vous définissez
+la spec, validez le plan, observez l'implémentation, et vérifiez le résultat. L'agent fait le travail répétitif — vous
+gardez le contrôle sur ce qui compte.
 
 ---
 
 ## L'application
 
-Un **annuaire interne d'entreprise** (inspiré d'AskBob chez OCTO Technology) — frontend React, backend Node.js/TypeScript.
+Un **annuaire interne d'entreprise** (inspiré d'AskBob chez OCTO Technology) — frontend React, backend
+Node.js/TypeScript.
 
-Le dossier `annuaire_V1/` contient l'application de départ. Votre objectif : implémenter la fonctionnalité de recherche de personnes décrite dans `annuaire_V1/ressources/instructions.txt`.
+Le dossier `annuaire_V1/` contient l'application de départ. Votre objectif : implémenter la fonctionnalité de recherche
+de personnes décrite dans `annuaire_V1/ressources/instructions.txt`.
 
 ---
 
@@ -26,17 +31,21 @@ Avant de commencer, assurez-vous que votre environnement est opérationnel.
 
 ## Le workflow Superpowers en 4 étapes
 
-Ce TP suit le workflow Superpowers dans l'ordre. Chaque étape correspond à un skill que votre agent invoquera automatiquement si vous l'avez bien installé.
+Ce TP suit le workflow Superpowers dans l'ordre. Chaque étape correspond à un skill que votre agent invoquera
+automatiquement si vous l'avez bien installé.
 
 ### Étape 1 — Comprendre et brainstormer
 
 **Skill :** `superpowers:brainstorming`
 
-Ouvrez votre agent IA sur le dossier `annuaire_V1/`. Donnez-lui le fichier `ressources/instructions.txt` comme point de départ. Le skill `brainstorming` doit se déclencher et vous guider pour construire une spec structurée avec user stories, edge cases et critères de succès.
+Ouvrez votre agent IA sur le dossier `annuaire_V1/`. Donnez-lui le fichier `ressources/instructions.txt` comme point de
+départ. Le skill `brainstorming` doit se déclencher et vous guider pour construire une spec structurée avec user
+stories, edge cases et critères de succès.
 
-**Ce que vous obtenez en sortie :** un fichier de spec validé, que vous aurez relu et approuvé avant de passer à l'étape suivante.
+**Ce que vous obtenez en sortie :** un fichier de spec validé, que vous aurez relu et approuvé avant de passer à l'étape
+suivante.
 
-**Consignes détaillées :** [workshop/01-brainstorm.md](./annuaire_V1/workshop/01-brainstorm.md)
+**Consignes détaillées :** [workshop-instructions/01-brainstorm.md](workshop-instructions/01-brainstorm.md)
 
 ---
 
@@ -44,11 +53,13 @@ Ouvrez votre agent IA sur le dossier `annuaire_V1/`. Donnez-lui le fichier `ress
 
 **Skill :** `superpowers:writing-plans`
 
-À partir de la spec validée, demandez à l'agent de créer un plan d'implémentation. Le plan doit détailler les fichiers à créer ou modifier, les tests prévus, et l'ordre d'exécution.
+À partir de la spec validée, demandez à l'agent de créer un plan d'implémentation. Le plan doit détailler les fichiers à
+créer ou modifier, les tests prévus, et l'ordre d'exécution.
 
-**Ce que vous obtenez en sortie :** un plan technique que vous aurez relu et approuvé avant de passer à l'étape suivante.
+**Ce que vous obtenez en sortie :** un plan technique que vous aurez relu et approuvé avant de passer à l'étape
+suivante.
 
-**Consignes détaillées :** [workshop/02-plan.md](./annuaire_V1/workshop/02-plan.md)
+**Consignes détaillées :** [workshop-instructions/02-plan.md](workshop-instructions/02-plan.md)
 
 ---
 
@@ -56,11 +67,12 @@ Ouvrez votre agent IA sur le dossier `annuaire_V1/`. Donnez-lui le fichier `ress
 
 **Skills :** `superpowers:executing-plans` + `superpowers:test-driven-development`
 
-L'agent exécute le plan tâche par tâche. Vous restez aux commandes : observez, intervenez si nécessaire, vérifiez les checkpoints.
+L'agent exécute le plan tâche par tâche. Vous restez aux commandes : observez, intervenez si nécessaire, vérifiez les
+checkpoints.
 
 **Ce que vous obtenez en sortie :** une implémentation avec tests passants, correspondant au plan validé.
 
-**Consignes détaillées :** [workshop/03-implement.md](./annuaire_V1/workshop/03-implement.md)
+**Consignes détaillées :** [workshop-instructions/03-implement.md](workshop-instructions/03-implement.md)
 
 ---
 
@@ -68,11 +80,13 @@ L'agent exécute le plan tâche par tâche. Vous restez aux commandes : observez
 
 **Skill :** `superpowers:verification-before-completion`
 
-Lancez l'application, testez les scénarios issus de votre spec, et faites le débrief : qu'est-ce que l'approche maîtrisée a changé concrètement par rapport au vibe coding ?
+Lancez l'application, testez les scénarios issus de votre spec, et faites le débrief : qu'est-ce que l'approche
+maîtrisée a changé concrètement par rapport au vibe coding ?
 
-**Ce que vous obtenez en sortie :** la confirmation que l'implémentation correspond à la spec, et une compréhension concrète de ce que le développement maîtrisé change par rapport au vibe coding.
+**Ce que vous obtenez en sortie :** la confirmation que l'implémentation correspond à la spec, et une compréhension
+concrète de ce que le développement maîtrisé change par rapport au vibe coding.
 
-**Consignes détaillées :** [workshop/04-verify.md](./annuaire_V1/workshop/04-verify.md)
+**Consignes détaillées :** [workshop-instructions/04-verify.md](workshop-instructions/04-verify.md)
 
 ---
 
@@ -80,10 +94,10 @@ Lancez l'application, testez les scénarios issus de votre spec, et faites le d�
 
 ```
 tp-annuaire/
-├── README.md              ← ce fichier
-├── SETUP.md               ← installation de l'environnement
-├── annuaire_V1/           ← application de départ (votre terrain de jeu)
-│   ├── ressources/        ← specs fonctionnelles et visuelles (votre input)
-│   └── workshop/          ← consignes étape par étape
-└── annuaire_VF/           ← version finale de référence (ne pas ouvrir avant la fin !)
+├── README.md                            ← ce fichier
+├── SETUP.md                             ← installation de l'environnement
+├── workshop-instructions/               ← consignes étape par étape
+├── annuaire_V1/                         ← application de départ (votre terrain de jeu)
+│   ├── ressources/                     ← specs fonctionnelles et visuelles (votre input)
+└── annuaire_VF/                         ← version finale de référence (ne pas ouvrir avant la fin !)
 ```

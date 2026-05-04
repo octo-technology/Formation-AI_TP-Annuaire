@@ -54,4 +54,4 @@ Intervenez si vous observez :
 
 ---
 
-> *Bloqué ou incertain sur comment intervenir ? → [hints.md](./hints.md)*
+> *Bloqué ou incertain sur comment intervenir ? → [hints.md](hints.md)*

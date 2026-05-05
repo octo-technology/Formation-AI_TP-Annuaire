@@ -23,7 +23,6 @@ Créer une **page de recherche** avec une liste déroulante de recherche (autoco
 
 ---
 
-## 🚀 Mode opératoire
 
 ### 1. Préparation de l'environnement
 
@@ -33,9 +32,12 @@ Créer une **page de recherche** avec une liste déroulante de recherche (autoco
 
 ### 2. Contraintes fonctionnelles et techniques
 
-Consulter le dossier `ressources` qui contient les **éléments fonctionnels et techniques imposés**.
+Consulter le dossier `ressources` qui contient les **éléments fonctionnels et techniques imposés**. 
 
-### 3. Processus de développement
+### 3. Déroulement du TP
+
+Appliquer l'**approche présentée dans la formation** en suivant autant que possible (le LLM réserve parfois des surprises) les étapes ci-dessous pour garantir un développement maîtrisé.
+
 
 #### Étape 1 : Initialisation du contexte
 ```bash
@@ -50,25 +52,18 @@ Consulter le dossier `ressources` qui contient les **éléments fonctionnels et 
 - Relire et itérer sur le contenu
 - Enregistrer le résultat dans `US_SEARCH.md`
 
-#### Étape 3 : User Story détaillée
-- Faire un prompt pour créer `US_Detailled_SEARCH.md` incluant :
-  - Les **edge cases**
-  - Les **tests d'acceptance**
-  - Tout élément pertinent pour une US complète
-- Itérer jusqu'à être satisfait du résultat
+Exemple de prompt : "je veux créer la page de recherche de personnes dans l'annuaire et l'affichage de la page signalétique. Commence à m'écrire une spécification FONCTIONNELLE  qui explique cette fonctionnalité.. Les détails connus sont dans instructions.txt. Enregistre dans SPEC_FUNC.md
+
 
 #### Étape 4 : Plan d'implémentation
-- Faire un prompt pour créer, à partir de `US_Detailled_SEARCH.md`, un plan d'implémentation : `US_ImplemPlan_SEARCH.md`
-- Le plan doit indiquer :
-  - Ce qui va être modifié
-  - Comment (avec potentiellement des extraits de code)
-  - Les tests prévus
-- Vérifier que les tests sont bien inclus, sinon les demander
-- Itérer jusqu'à être satisfait du résultat
+-Faire un prompt poru créer un plan d'implémentation.
+
+Exemple de prompt : "A partir de la spécification, écrit moi le plan d'implémentation que tu proposes dans un point "md". S'il y a des choix à clarifier pose moi des questions"
+
 
 #### Étape 5 : Implémentation
-- Lancer l'agent IA sur le codage
-- Observer le travail de l'agent
+- Relire le plan d'implémentation
+- Demander à l'IA d'implémenter la première "phase" (ou étape suivant comment il l'a nommé)
 
 #### Étape 6 : Vérification et débrief
 - Examiner le code produit
@@ -77,6 +72,4 @@ Consulter le dossier `ressources` qui contient les **éléments fonctionnels et 
 
 ---
 
-## 📚 Approche recommandée
 
-Appliquer l'**approche présentée dans la formation** en suivant scrupuleusement les étapes ci-dessus pour garantir un développement maîtrisé et de qualité.

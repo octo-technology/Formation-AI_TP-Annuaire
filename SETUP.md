@@ -87,6 +87,25 @@ Dans Copilot Chat, basculer en mode "Agent". Les skills Superpowers ne se décle
 
 ---
 
+### OpenCode (CLI)
+
+**macOS et Windows :**
+
+1. Installer OpenCode si ce n'est pas déjà fait : voir [opencode.ai](https://opencode.ai).
+
+2. Ajouter Superpowers dans votre `opencode.json` (global ou projet) :
+```json
+{
+  "plugin": ["superpowers@git+https://github.com/obra/superpowers.git"]
+}
+```
+
+3. Redémarrer OpenCode — le plugin s'installe automatiquement via Bun et enregistre tous les skills.
+
+4. Vérifier : demander à l'agent *"Tell me about your superpowers"* — il doit lister les skills disponibles.
+
+---
+
 ## 3. Lancer l'application de départ
 
 ```bash

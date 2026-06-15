@@ -64,13 +64,11 @@ app.use((err: Error, _req: Request, res: Response, _next: NextFunction) => {
  * Start server if this file is run directly
  */
 // Check if this module is the main entry point (ES module compatible)
-const isMainModule = import.meta.url === `file://${process.argv[1]}`;
 
-if (isMainModule) {
-  const PORT = process.env.PORT || 3001;
-  
-  app.listen(PORT, () => {
-    console.log(`Backend server running on http://localhost:${PORT}`);
-    console.log(`Health check available at http://localhost:${PORT}/api/health`);
-  });
-}
+const PORT = process.env.PORT || 3001;
+
+app.listen(PORT, () => {
+  console.log(`Backend server running on http://localhost:${PORT}`);
+  console.log(`Health check available at http://localhost:${PORT}/api/health`);
+});
+

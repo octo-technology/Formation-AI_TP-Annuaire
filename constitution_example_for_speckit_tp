@@ -1,0 +1,25 @@
+# Annuaire Constitution
+
+
+## Core Principles
+
+### Conformité au design graphique
+Quand des images d'écran sont données, le code développé doit produire un écran aussi près que possible de l'image. Si c'est trop complexe, proposer des simplifications à l'utilisateur en indiquant ce que cela va changer visuellement et l'intérêt de cette simplification. Ne pas implémenter de changement visuel sans validation explicite de l'utilisateur
+
+
+### Test-First (NON-NEGOTIABLE)
+TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced 
+
+
+
+## Controlled introduction of new technologies
+use technologies already in the code. If new technology is required, make proposal to the user who must validate them
+
+
+
+## Governance
+Constitution supersedes all other practices; Amendments require documentation, approval, migration plan 
+
+
+**Version**: 1.1 | **Ratified**: 2025-01-01 | **Last Amended**: 2025-01-02
+

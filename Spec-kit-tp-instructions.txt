@@ -1,0 +1,9 @@
+Télécharger le tp  “tp-annuaire-main-speckit”
+Dezipper et ouvrir votre IDE sur le folder “Annuaire V1”
+Demander à votre agent d’installer spec-kit (https://github.com/github/spec-kit)
+Installer spec kit
+specify init
+Regarder les répertoires ajoutés : agents - workflow
+initialiser la “constitution” avec le fichier fournit à la racine du tp
+Suivre le flux en lançant l’agent specify en lui indiquant que les infos sur ce que l’on veut produire sont dans le répertoire “ressources”
+Suivez le processus en lancant les agents successivement

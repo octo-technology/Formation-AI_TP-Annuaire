@@ -46,21 +46,14 @@ annuaire/
 │   ├── tests/        # Vitest tests
 │   └── README.md     # Backend documentation
 │
-├── frontend/         # Application React avec landing page
-│   ├── src/
-│   │   ├── components/  # React components (LandingPage.tsx)
-│   │   ├── services/    # API services (healthCheck.ts)
-│   │   ├── styles/      # CSS styles
-│   │   └── types/       # TypeScript types
-│   ├── tests/           # Vitest + RTL tests
-│   └── README.md        # Frontend documentation
-│
-└── specs/            # Spécifications et documentation
-    └── 001-tech-first-impl/
-        ├── spec.md           # Feature specification
-        ├── plan.md           # Technical plan
-        ├── tasks.md          # Implementation tasks
-        └── quickstart.md     # Setup guide
+└── frontend/         # Application React avec landing page
+    ├── src/
+    │   ├── components/  # React components (LandingPage.tsx)
+    │   ├── services/    # API services (healthCheck.ts)
+    │   └── types/       # TypeScript types
+    ├── tests/           # Vitest + RTL tests
+    └── README.md        # Frontend documentation
+
 ```
 
 ---
